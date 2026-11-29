@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Sai Suseel Mohan Saride, Applied AI Solutions Analyst, Bengaluru, India. I turn manual retail work into systems that run. Chart of JioMart review moderation accuracy: Gemma 2 text moderation 96.2% against 60% for the manual process; spam or unclear 92% on 3,000+ reviews; seller and service 90% on 3,000+ reviews; non-English 86% on 1,600+ reviews; Gemma 3 12B image moderation 90-97.5% across 12 product categories.">
+  <img src="banner.svg" width="100%" alt="Sai Suseel Mohan Saride, AI Solutions and Business Analyst, Bengaluru, India. I turn manual retail work into systems that run. Chart of JioMart review moderation accuracy: Gemma 2 text moderation 96.2% against 60% for the manual process; spam or unclear 92% on 3,000+ reviews; seller and service 90% on 3,000+ reviews; non-English 86% on 1,600+ reviews; Gemma 3 12B image moderation 90-97.5% across 12 product categories.">
 </p>
 
 <p align="center">
@@ -9,9 +9,9 @@
   <a href="mailto:saisuseelmohan@gmail.com"><img alt="Email: saisuseelmohan@gmail.com" src="https://img.shields.io/badge/Email-saisuseelmohan%40gmail.com-398AD6?style=flat-square"></a>
 </p>
 
-**Applied AI Solutions Analyst** with 2+ years of experience deploying multimodal LLM systems, RAG pipelines and internal apps in retail and e-commerce. At JioMart I deployed Gemma 2 text moderation at 96.2% accuracy and Gemma 3 (12B) image moderation at 90-97.5%, saving 2,400+ hours a month. Open to AI, analytics and data roles, India or remote.
+**AI Solutions and Business Analyst** with 2+ years of experience deploying multimodal LLM systems, RAG pipelines and internal apps in retail and e-commerce. At JioMart I deployed Gemma 2 text moderation at 96.2% accuracy and Gemma 3 (12B) image moderation at 90-97.5%, saving the 2,400+ hours a month moderators spent accepting or rejecting reviews by hand against SOPs. Open to AI, analytics and data roles, India or remote.
 
-**Start here:** [Product Q&A with web scraping, RAG and Llama 3](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama), from my Reliance Retail internship: answer accuracy improved by 40%, scored against human-graded answers.
+**Start here:** [Product Q&A with web scraping, RAG and Llama 3](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama), from my Reliance Retail internship: answer accuracy improved by 40%, with the LLM's answers measured against human-written answers.
 
 ## Experience
 
@@ -45,9 +45,9 @@ The employer work above has no public repo; the projects below are code I can sh
 
 | Project | What it does | Outcome |
 |---|---|---|
-| [**Product Q&A: RAG + Llama 3**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama) | Llama 3 on Ollama screens customer questions, then answers from the scraped product page | Answer accuracy up 40% (human-graded) in the internship |
-| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant-) | Search, fetch and GPT-4o-mini summary of a research question | Working notebook with a saved run |
-| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages-) | Speech or text in 11 Indian language settings to a structured cart with Gemma 3 12B | Streamlit prototype |
+| [**Product Q&A: RAG + Llama 3**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama) | Llama 3 on Ollama screens customer questions, then answers from the scraped product page | Answer accuracy up 40%, measured against human-written answers (internship) |
+| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant) | Search, fetch and GPT-4o-mini summary of a research question | Working notebook with a saved run |
+| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages) | Speech or text in 11 Indian language settings to a structured cart with Gemma 3 12B | Streamlit prototype |
 | [**Stock price forecaster**](https://github.com/saisuseelmohan2003/Stock_Price_Prediction_With_Streamlit) | LSTM on a year of daily closes, 30-day forecast | [Live demo](https://stockpricepredictionwithapp-kyxc8oxep2rud8slaiyeed.streamlit.app/) |
 | [**Portfolio site**](https://github.com/saisuseelmohan2003/saisuseelmohan2003.github.io) | Case studies with charts drawn from resume figures | [Live site](https://saisuseelmohan2003.github.io) |
 
