@@ -11,54 +11,51 @@
 
 **Applied AI Solutions Analyst** with 2+ years of experience deploying multimodal LLM systems, RAG pipelines and full-stack internal applications in retail and e-commerce. At JioMart I deployed Gemma 2 and Gemma 3 (12B) text and image moderation with up to 97.5% accuracy, saving 2,400+ hours a month. Open to AI, analytics and data roles, India or remote.
 
-**Start here:** [Product Q&A with web scraping, RAG and Llama 3](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama), the system I built as a Summer Intern at Reliance Retail. Llama 3 screens each customer question, then answers approved ones from the product page alone. It improved answer accuracy by 40%, scored against human-graded answers.
+**Start here:** [Product Q&A with web scraping, RAG and Llama 3](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama), built as a Summer Intern at Reliance Retail. Llama 3 screens each customer question, then answers approved ones from the product page alone; answer accuracy improved by 40%, scored against human-graded answers.
 
 ## Experience
 
-**AI Solutions and Business Analyst**, Aukera Grown Diamond Jewellery, Bengaluru. Feb 2026 - Sep 2026.<br>
-A lab-grown diamond jewellery brand with 31 stores in 7 cities.
+**AI Solutions and Business Analyst**, Aukera Grown Diamond Jewellery (31 stores in 7 cities), Bengaluru. Feb 2026 - Sep 2026.
 
-- Engineered a daily store-reputation monitor (Google Places API, Gemini) that sorts reviews into 13 categories and alerts on reviews of 3 stars or less and on 7-day rating drops.
-- Shipped 6+ internal web apps, most on Cloudflare (Workers, Pages, R2, D1, KV), replacing spreadsheets: a React national stock lookup, a compliance tracker and a Shopify-synced recommender.
+- Engineered a daily store-reputation monitor (Google Places API, Gemini): reviews sorted into 13 categories, alerts for reviews of 3 stars or less and 7-day rating drops.
+- Shipped 6+ internal web apps, most on Cloudflare (Workers, Pages, R2, D1, KV): a React national stock lookup, a compliance tracker and a Shopify-synced recommender.
 - Audited Generative Engine Optimization (GEO) in 6 AI assistants: 36.1% AI share of voice vs. 16.6% for the nearest rival.
-- Owned the daily merchandising ETL: Python notebooks replaced a manual Excel merge of 9+ source files that feeds store replenishment, saving 5 manual hours a day.
+- Replaced a manual Excel merge of 9+ source files with Python notebooks for the daily merchandising ETL, saving 5 manual hours a day.
 
 **Data Analyst**, Reliance Retail (JioMart), Bengaluru. Aug 2024 - Feb 2026.
 
-- Launched Gemma 2 LLM review moderation at 96.2% accuracy vs. 60% for the prior manual process. Review handling went from 20 days to real time, with 20x moderation capacity and 83% lower cost.
-- Designed NLP review classifiers (prompt engineering, JSON output): spam or unclear text 92% on 3,000+ reviews, seller and service issues 90% on 3,000+, non-English 86% on 1,600+.
-- Extended moderation to images with Gemma 3 12B (multimodal) in 12 product categories at 90-97.5% accuracy: PII, nudity and violence, screenshots and packaging photos.
-- Created a Gemma 2 keyword-suggestion tool for review writers: 70%+ fewer vague reviews and 40% more high-quality, keyword-rich reviews.
-- For the Finance team: consolidated data for 842 stores into 16 analytical P&L templates (Python, Excel), cutting monthly reporting time by 95%; validated 7 GB a month of delivery-partner billing (Rs. 175 Cr a month) in Python and Jupyter, with projected savings of Rs. 0.96 Cr to 1.2 Cr a year.
-- Computed Rs. 26.2 Cr of distance-based incentives for 3,240 stores from 19.8M delivery records.
+- Launched Gemma 2 LLM review moderation at 96.2% accuracy vs. 60% for the prior manual process; review handling went from 20 days to real time, with 20x capacity and 83% lower cost.
+- Built NLP review classifiers with JSON output: spam or unclear 92% on 3,000+ reviews, seller and service 90% on 3,000+, non-English 86% on 1,600+.
+- Extended moderation to images with Gemma 3 12B in 12 product categories at 90-97.5% accuracy (PII, nudity and violence, screenshots, packaging photos).
+- Created a Gemma 2 keyword-suggestion tool for review writers: 70%+ fewer vague reviews, 40% more high-quality, keyword-rich reviews.
+- Consolidated data for 842 stores into 16 P&L templates (Python, Excel), cutting monthly reporting time by 95%.
+- Validated 7 GB a month of delivery-partner billing (Rs. 175 Cr a month), with projected savings of Rs. 0.96 Cr to 1.2 Cr a year.
 
-**Summer Intern**, Reliance Retail (JioMart), Bengaluru. May 2024 - Aug 2024.
+**Summer Intern**, Reliance Retail (JioMart). May 2024 - Aug 2024. Built the product Q&A system featured below.
 
-- Developed a product Q&A system (web scraping, RAG, Llama 3 on Ollama, MySQL) that improved answer accuracy by 40% (human-graded) and rejected abusive, prohibited, personal and non-English questions. [Code](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama)
-
-The moderation and finance work above is employer-owned and has no public repo; the projects below are the code I can share.
+The employer work above has no public repo; the projects below are the code I can share.
 
 ## Featured projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Product Q&A: RAG + Llama 3**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama) | Screens customer questions against 5 rejection rules, then answers approved ones from the scraped product page. Internship result: answer accuracy up 40%, human-graded. | Python, LangChain, Ollama (Llama 3), GPT-3.5 Turbo, BeautifulSoup, MySQL |
-| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant-) | Research agent: Google search through SerpAPI, page fetch, MiniLM embedding re-rank and a GPT-4o-mini executive summary, logged to SQLite. | Python, OpenAI, sentence-transformers, scikit-learn, SQLite |
-| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages-) | Turns speech or text in 11 Indian language settings into a structured cart (product, quantity, unit, category) with Gemma 3 12B, and replies in the shopper's language. | Streamlit, LangChain, Ollama (Gemma 3), Vosk, SpeechRecognition |
-| [**Stock price forecaster**](https://github.com/saisuseelmohan2003/Stock_Price_Prediction_With_Streamlit) | Trains an LSTM on a year of daily closing prices and forecasts the next 30 days. [Live demo](https://stockpricepredictionwithapp-kyxc8oxep2rud8slaiyeed.streamlit.app/) | TensorFlow / Keras, yfinance, Streamlit |
-| [**Product Q&A: RAG + GPT-3.5**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-GPT-3.5-Turbo) | A simpler variant: answers stored product questions with GPT-3.5 Turbo, using the scraped page as context. | Python, OpenAI, BeautifulSoup, MySQL |
-| [**Portfolio site**](https://github.com/saisuseelmohan2003/saisuseelmohan2003.github.io) | Case studies whose charts are drawn at build time from resume figures. [Live site](https://saisuseelmohan2003.github.io) | Astro, TypeScript, GitHub Pages |
+| Project | Problem | Built with | Outcome |
+|---|---|---|---|
+| [**Product Q&A: RAG + Llama 3**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama) | Customer questions on product pages need screening and accurate answers | Llama 3 on Ollama, LangChain, BeautifulSoup, MySQL | Answer accuracy up 40% (human-graded) in the internship |
+| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant-) | Turning a research question into a sourced summary takes many searches | SerpAPI, sentence-transformers, GPT-4o-mini, SQLite | Working notebook with a saved run; no quality metric yet |
+| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages-) | Shoppers speak orders in many Indian languages, carts need structured items | Gemma 3 12B on Ollama, LangChain, Vosk, Streamlit | Prototype: speech or text in 11 language settings to an editable cart |
+| [**Stock price forecaster**](https://github.com/saisuseelmohan2003/Stock_Price_Prediction_With_Streamlit) | Forecast a ticker's next 30 days from its recent closes | LSTM (TensorFlow / Keras), yfinance, Streamlit | [Live demo](https://stockpricepredictionwithapp-kyxc8oxep2rud8slaiyeed.streamlit.app/); no backtest yet |
+| [**Product Q&A: RAG + GPT-3.5**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-GPT-3.5-Turbo) | Same questions, answered through a hosted model | GPT-3.5 Turbo, BeautifulSoup, MySQL | First version; the Llama 3 build adds screening |
+| [**Portfolio site**](https://github.com/saisuseelmohan2003/saisuseelmohan2003.github.io) | Show the work with its real figures | Astro, TypeScript, GitHub Pages | [Live site](https://saisuseelmohan2003.github.io): charts drawn at build time from resume figures |
 
 ## Skills
 
-| Area | Tools and methods |
+| Area | Used in the work above |
 |---|---|
-| **GenAI** | Gemma, Llama 3, GPT, Claude, Gemini, RAG, LangChain, Ollama, prompt engineering, AI agents |
-| **ML and NLP** | Text and image classification, structured output, model evaluation, scikit-learn |
-| **Programming and data** | Python, SQL, JavaScript, Pandas, NumPy, MySQL, PostgreSQL, Jupyter, Git |
-| **Statistics** | Statistical analysis, A/B testing, regression, clustering, time-series forecasting |
-| **BI and ETL** | Excel (Power Query, VBA), Power BI, Tableau, Plotly, data visualization, ETL, data cleaning |
-| **Web and cloud** | React, Cloudflare (Workers, Pages, D1, R2, KV), Google Places API, Streamlit, web scraping |
+| **GenAI** | Gemma 2 and 3, Llama 3, GPT, Gemini, RAG, LangChain, Ollama, prompt engineering, structured JSON output |
+| **ML and NLP** | Text and image classification, embeddings and semantic search, LSTM forecasting, scikit-learn |
+| **Data** | Python, SQL (MySQL, SQLite), Pandas, NumPy, Jupyter, Excel, ETL |
+| **Apps and cloud** | React, Cloudflare (Workers, Pages, D1, R2, KV), Google Places API, Streamlit, web scraping |
+
+Full skills list in the [resume](https://saisuseelmohan2003.github.io/resume.pdf).
 
 ## Education and certifications
 

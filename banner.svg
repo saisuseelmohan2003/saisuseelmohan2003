@@ -27,5 +27,5 @@
 <text x="640" y="344" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#ECEDEE">Gemma 3 12B images, 12 categories</text>
 <text x="1144" y="344" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" style="font-variant-numeric: tabular-nums" fill="#ECEDEE">90-97.5%</text>
 <rect x="640" y="354" width="504.00" height="16" fill="url(#e)"/><rect x="640.00" y="354" width="453.60" height="16" fill="url(#f)"/><rect x="1093.60" y="354" width="35.28" height="16" fill="url(#l)"/><rect x="1128.88" y="354" width="1.30" height="16" fill="#9AD0FF"/>
-<text x="640" y="400" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8E9196">1 tick = 1 percentage point. Reliance Retail, Aug 2024 - Sep 2025.</text>
+<text x="640" y="400" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8E9196">1 tick = 1 percentage point. Moderation projects, Aug 2024 - Sep 2025.</text>
 </svg>
