@@ -9,7 +9,11 @@
   <a href="mailto:saisuseelmohan@gmail.com"><img alt="Email: saisuseelmohan@gmail.com" src="https://img.shields.io/badge/Email-saisuseelmohan%40gmail.com-398AD6?style=flat-square"></a>
 </p>
 
-**AI Solutions and Business Analyst** with 2+ years of experience deploying multimodal LLM systems, RAG pipelines and internal apps in retail and e-commerce. At JioMart I deployed Gemma 2 and Gemma 3 (12B) review moderation, saving the 2,400+ hours a month moderators spent accepting or rejecting reviews by hand against SOPs; at Aukera I built 6+ production React/Cloudflare apps and automated AI review-monitoring workflows. Open to AI, analytics and data roles, India or remote.
+**AI Solutions and Business Analyst**, most recently at Aukera (Feb 2026 - Sep 2026), with 2+ years of experience deploying multimodal LLM systems, RAG pipelines and internal apps in retail and e-commerce.
+
+- At JioMart I deployed Gemma 2 and Gemma 3 (12B) review moderation, saving the 2,400+ hours a month moderators spent accepting or rejecting reviews by hand against SOPs.
+- At Aukera I built 6+ production React/Cloudflare apps and automated AI review-monitoring workflows.
+- Open to AI, analytics and data roles, India or remote.
 
 **Start here:** [Product Q&A with web scraping, RAG and Llama 3](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama), from my Reliance Retail internship: answer accuracy improved by 40%, with the LLM's answers measured against human-written answers.
 
@@ -46,10 +50,10 @@ The employer work above has no public repo; the projects below are code I can sh
 | Project | Problem | Stack | Outcome |
 |---|---|---|---|
 | [**Product Q&A: RAG + Llama 3**](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-Llama-3-with-Ollama) | Customer questions on product pages need screening before they are answered | Llama 3 on Ollama, LangChain, BeautifulSoup, MySQL | Rejects 5 kinds of bad questions and answers the rest from the page; answer accuracy up 40% against human-written answers (internship) |
-| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant) | A research question takes many searches and pages to answer | SerpAPI, sentence-transformers, GPT-4o-mini, SQLite | One question in, a three-part executive summary (insights, trends, next steps) out, built from 5 web results |
-| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages) | Shoppers order groceries by voice in many Indian languages | Gemma 3 12B on Ollama, LangChain, Vosk, Streamlit | A spoken or typed request in 11 language settings becomes an editable cart (product, quantity, unit, category) with a reply in the same language |
+| [**InsightRover**](https://github.com/saisuseelmohan2003/InsightRover-AI-Research-Assistant) | A research question takes many searches and pages to answer | SerpAPI, sentence-transformers, GPT-4o-mini, SQLite | Working notebook with one saved run (a three-part executive summary from 5 web results); not yet evaluated |
+| [**Voice shopping co-pilot**](https://github.com/saisuseelmohan2003/JioMart-AI-Shopping-Co-Pilot-Voice-Regional-Languages) | Shoppers order groceries by voice in many Indian languages | Gemma 3 12B on Ollama, LangChain, Vosk, Streamlit | Working prototype: 11 language settings to an editable cart and a same-language reply; not yet evaluated |
 | [**Stock price forecaster**](https://github.com/saisuseelmohan2003/Stock_Price_Prediction_With_Streamlit) | Forecast a ticker's next 30 days from its recent closes | LSTM (TensorFlow / Keras), yfinance, Streamlit | Trains on a year of daily closes per run and charts a 30-day forecast; [live demo](https://stockpricepredictionwithapp-kyxc8oxep2rud8slaiyeed.streamlit.app/) |
-| [**Portfolio site**](https://github.com/saisuseelmohan2003/saisuseelmohan2003.github.io) | Show the work with its real figures | Astro, TypeScript, GitHub Pages | [Live site](https://saisuseelmohan2003.github.io) whose charts are drawn at build time from resume figures |
+| [**Portfolio site**](https://github.com/saisuseelmohan2003/saisuseelmohan2003.github.io) | Show the work with its real figures | Astro, TypeScript, GitHub Pages | [Live site](https://saisuseelmohan2003.github.io); every chart is drawn at build time from resume figures |
 
 Also pinned: the [GPT-3.5 Turbo version](https://github.com/saisuseelmohan2003/Automated-Question-Answering-System-Using-Web-Scraping-RAG-and-GPT-3.5-Turbo) of the Q&A system.
 
